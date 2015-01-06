@@ -1,0 +1,1 @@
+I'm tired and lazy. Extend Module or RedditModule. You should be able to figure out the rest.
